@@ -1,6 +1,4 @@
-# Dockerfile estándar (SIN optimizar) - solo para comparar tamaño
-# Esta imagen incluye TODO el entorno de Go (compilador, herramientas, etc.)
-FROM golang:1.22
+FROM golang:1.24
 
 WORKDIR /app
 
